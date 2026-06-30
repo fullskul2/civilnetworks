@@ -1,0 +1,152 @@
+{
+    "self": {
+        "ClassName": "group",
+        "UniqueID": "ExpertTechRoot01",
+        "Name": "ExpertTechnicianOutfit",
+        "EditorExpand": true
+    },
+    "children": [
+        {
+            "self": {
+                "ClassName": "model",
+                "UniqueID": "BaseTech01",
+                "Name": "BaseTech",
+                "Model": "models/civilnetworks/scp/technician/tech_01.mdl"
+            }
+        },
+        {
+            "self": {
+                "ClassName": "model",
+                "UniqueID": "Badge01",
+                "Name": "ClearanceBadge",
+                "Bone": "chest",
+                "Model": "models/civilnetworks/scp/items/clearance_card.mdl",
+                "Material": "materials/civilnetworks/scp/items/clearance_level_3.vmt",
+                "Position": "2 -4 0",
+                "Angles": "0 0 0",
+                "Scale": "1 1 1"
+            }
+        },
+        {
+            "self": {
+                "ClassName": "model",
+                "UniqueID": "Wrench01",
+                "Name": "ToolWrench",
+                "Bone": "spine 2",
+                "Model": "models/props_c17/tools_wrench01a.mdl",
+                "Scale": "0.7 0.7 0.7",
+                "Position": "-3 0 -2",
+                "Angles": "0 90 0"
+            }
+        },
+        {
+            "self": {
+                "ClassName": "model",
+                "UniqueID": "Tablet01",
+                "Name": "TechTablet",
+                "Bone": "right thigh",
+                "Model": "models/props_lab/clipboard.mdl",
+                "Material": "materials/civilnetworks/scp/items/tablet_screen.vmt",
+                "Position": "1 -2 -1",
+                "Angles": "10 0 90",
+                "Scale": "0.8 0.8 0.8"
+            }
+        },
+        {
+            "self": {
+                "ClassName": "model",
+                "UniqueID": "Patch01",
+                "Name": "TechPatch",
+                "Bone": "spine 2",
+                "Model": "models/pac/proxy.mdl",
+                "Material": "materials/civilnetworks/scp/symbols/tech_patch.vmt",
+                "Alpha": 0.8,
+                "Scale": "1 1 1",
+                "Position": "0 -5 0"
+            }
+        },
+        {
+            "self": {
+                "ClassName": "model",
+                "UniqueID": "Goggles01",
+                "Name": "Goggles",
+                "Bone": "head",
+                "Model": "models/civilnetworks/scp/items/goggles.mdl",
+                "Position": "0 2 0",
+                "Angles": "0 0 0",
+                "Scale": "1 1 1"
+            }
+        },
+        {
+            "self": {
+                "ClassName": "model",
+                "UniqueID": "Helmet01",
+                "Name": "TechHelmet",
+                "Bone": "head",
+                "Model": "models/civilnetworks/scp/items/helmet_tech.mdl",
+                "Position": "0 0 3",
+                "Angles": "0 0 0",
+                "Scale": "1 1 1"
+            }
+        },
+        {
+            "self": {
+                "ClassName": "effect",
+                "UniqueID": "Glow01",
+                "Name": "DiagnosticGlow",
+                "Effect": "sprites/light_glow02.vmt",
+                "Alpha": 0.15,
+                "Color": "150 200 255",
+                "Position": "0 0 0",
+                "Scale": "1 1 1"
+            }
+        },
+        {
+            "self": {
+                "ClassName": "bone",
+                "UniqueID": "Idle01",
+                "Name": "IdleBreathing",
+                "Bone": "spine 2",
+                "Speed": 0.2,
+                "Scale": "1 1 1",
+                "Position": "0 0 0",
+                "Angles": "0 0 0",
+                "EditorExpand": true
+            },
+            "children": [
+                {
+                    "self": {
+                        "ClassName": "animation",
+                        "UniqueID": "IdleAnim01",
+                        "Name": "BreathAnim",
+                        "Animation": "idle",
+                        "Rate": 0.1
+                    }
+                }
+            ]
+        },
+        {
+            "self": {
+                "ClassName": "bone",
+                "UniqueID": "Walk01",
+                "Name": "WalkSway",
+                "Bone": "spine 1",
+                "Speed": 1,
+                "Scale": "1 1 1",
+                "Position": "0 0 0",
+                "Angles": "0 0 0"
+            },
+            "children": [
+                {
+                    "self": {
+                        "ClassName": "animation",
+                        "UniqueID": "WalkAnim01",
+                        "Name": "WalkAnim",
+                        "Animation": "walk_all",
+                        "Rate": 1
+                    }
+                }
+            ]
+        }
+    ]
+}
